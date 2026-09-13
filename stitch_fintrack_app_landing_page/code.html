@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"surface-container-highest":"#dae2fd","primary":"#b52603","secondary-fixed-dim":"#4edea3","surface":"#faf8ff","tertiary-fixed":"#e1e0ff","on-primary-fixed-variant":"#8c1900","surface-tint":"#b52603","surface-container":"#eaedff","on-secondary-fixed":"#002113","background":"#faf8ff","outline-variant":"#e3beb6","secondary-fixed":"#6ffbbe","surface-variant":"#dae2fd","on-primary-fixed":"#3d0600","surface-container-high":"#e2e7ff","on-surface":"#131b2e","tertiary-fixed-dim":"#c0c1ff","on-error":"#ffffff","on-secondary":"#ffffff","on-surface-variant":"#5b403a","error":"#ba1a1a","inverse-surface":"#283044","on-primary":"#ffffff","tertiary-container":"#8285ff","on-primary-container":"#5a0c00","on-tertiary-fixed-variant":"#2f2ebe","surface-bright":"#faf8ff","on-tertiary":"#ffffff","surface-container-lowest":"#ffffff","on-secondary-container":"#00714d","on-tertiary-container":"#0e009a","on-secondary-fixed-variant":"#005236","error-container":"#ffdad6","inverse-on-surface":"#eef0ff","surface-dim":"#d2d9f4","inverse-primary":"#ffb4a3","on-background":"#131b2e","primary-container":"#ff5a36","secondary":"#006c49","primary-fixed-dim":"#ffb4a3","secondary-container":"#6cf8bb","outline":"#8f7069","on-tertiary-fixed":"#07006c","surface-container-low":"#f2f3ff","on-error-container":"#93000a","tertiary":"#494bd6","primary-fixed":"#ffdad2"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.75rem","margin":"2rem","space-2xl":"4rem","space-lg":"1.5rem","gutter":"1.5rem","space-2xs":"0.25rem","margin-mobile":"1rem","space-md":"1rem","space-xs":"0.5rem","space-3xl":"6rem","space-xl":"2.5rem","gutter-mobile":"1rem"},"fontFamily":{"headline-lg-mobile":["Plus Jakarta Sans"],"numeric-rupee-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"display-hero":["Plus Jakarta Sans"],"body-xl":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"numeric-rupee-md":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"display-hero-mobile":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"]},"fontSize":{"headline-lg-mobile":["22px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"700"}],"numeric-rupee-lg":["32px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"22px","fontWeight":"400"}],"headline-lg":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"700"}],"display-hero":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"body-xl":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"numeric-rupee-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-xl-mobile":["28px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-hero-mobile":["36px",{"lineHeight":"42px","letterSpacing":"-0.025em","fontWeight":"800"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1200px] mx-auto px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="FinTrack Logo Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1W_xf5q-w5h4aptoamO1P-HJpOvw3P6PWTUBLae3DXZwFI0xA5wIwWtfQSMWgGTqQ-VK7gNiIqjjvAFSSyL3-r0xzQp_6PJZqKrvyVPRGemZ41EnRhMgdrmVmyuhbc7IQr1Ff6N2pwy1Bxi6g_kqFH71QtH2VUcg8UunrNx11ELZpulQcK1Se7KtCdq7v4qZaaVjBDIYTZcOV8Pjicwp43zuSPFVAgdbHAVFEbyOIxVLtWbbAuOAk1m5Q"/><span class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight">FinTrack</span></div><nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a aria-current="page" class="transition-colors text-primary font-bold" data-path="home" href="#">Features</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="security" href="#">Security</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="faq" href="#">FAQ</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-[0_10px_25px_-4px_rgba(255,90,54,0.35),0_4px_10px_-2px_rgba(255,90,54,0.20)] hover:brightness-105 transition-all" data-path="download-apk" href="#"><span class="material-symbols-outlined text-[20px]">android</span><span>Download APK</span></a><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOHK9mnYXCPTa7xZjAnFuqh1ECjRBoWh4PvRrjvkFCaI1KxrJo_Bq7ntdyw2Poc-9H6cpp1Pjc3s3mBiD7sjcZtoZQDZqpLSUC5buiWrvdKeCZ1nO9V-rukjV-tVn9kuROruTmq0ZLJGZzYeDKyRm7ui82DAvr2mzNaBN4FdF7hdkbzAcaD688KlmXFQ_cVCgvoQSUJGG4NcGeG6gib6VIPUxsQrJ4mxsctKYmwWk2PNboAyPEt6o"/></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Top Subtle Background Ambient Glows -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[500px] bg-primary-container/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-96 right-[-100px] w-[450px] h-[450px] bg-secondary-container/20 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- 1. HERO SECTION -->
+<section class="max-w-[1200px] mx-auto px-gutter pt-space-xl pb-space-3xl w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left Column: Copy & CTAs -->
+<div class="lg:col-span-7 flex flex-col items-start gap-space-md">
+<!-- Pill Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-2xs rounded-full bg-surface-container-high shadow-sm">
+<span class="inline-block w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+<span class="font-label-md text-label-md text-on-surface">Designed for Early-Career Pros &amp; Tech Grads (18–25)</span>
+<span class="text-on-surface-variant font-label-md text-label-md">• v2.4 APK Live</span>
+</div>
+<!-- Main Headline -->
+<h1 class="font-display-hero text-display-hero text-on-surface font-extrabold tracking-tight">
+            Know where your money goes.
+          </h1>
+<!-- Subheadline -->
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-xl">
+            FinTrack helps digital-native young professionals track daily UPI &amp; card spends, automate office reimbursements, split flats &amp; trips effortlessly, and unlock private AI spending insights.
+          </p>
+<!-- Primary Download Action Area -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md w-full pt-space-xs">
+<a class="group inline-flex items-center justify-between gap-space-md px-space-lg py-space-sm rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg shadow-[0_10px_25px_-4px_rgba(255,90,54,0.35),0_4px_10px_-2px_rgba(255,90,54,0.20)] hover:brightness-105 transition-all" href="#download">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[24px]">android</span>
+<div class="flex flex-col items-start text-left">
+<span class="font-headline-md text-[16px] leading-tight">Download FinTrack APK</span>
+<span class="font-label-md text-[11px] opacity-90">v2.4.1 • Direct 28 MB Install</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] transition-transform group-hover:translate-y-0.5">download</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-full bg-surface-container-lowest text-on-surface font-label-lg text-label-lg shadow-sm hover:bg-surface-container transition-all" href="#features">
+<span>Explore Features</span>
+<span class="material-symbols-outlined text-[18px]">arrow_downward</span>
+</a>
+</div>
+<!-- Trust Badges Strip -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">4.9/5 Rating</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">by 34k+ Indians</span>
+</div>
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified_user</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">100% On-Device</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Local Encryption</span>
+</div>
+<div class="flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-[18px] text-secondary-container text-[#006c49]">currency_rupee</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">₹0</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">No Subscription Fees</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Interactive Smartphone Mockup -->
+<div class="lg:col-span-5 flex justify-center lg:justify-end relative">
+<!-- Realistic Smartphone Shell (320px x 650px) -->
+<div class="w-[330px] rounded-[42px] bg-on-surface p-3 shadow-[0_20px_50px_rgba(15,23,42,0.18)] relative">
+<!-- Screen Area -->
+<div class="w-full bg-surface rounded-[34px] overflow-hidden flex flex-col text-on-surface select-none">
+<!-- Phone Status Bar -->
+<div class="px-5 pt-3 pb-1 flex items-center justify-between text-on-surface font-label-md text-[11px] bg-surface">
+<span class="font-bold">9:41</span>
+<!-- Dynamic Island / Speaker Pill -->
+<div class="w-20 h-4 rounded-full bg-on-surface mx-auto"></div>
+<div class="flex items-center gap-1">
+<span class="font-bold">5G</span>
+<span class="material-symbols-outlined text-[14px]">battery_full</span>
+</div>
+</div>
+<!-- FinTrack App Header -->
+<div class="px-5 py-3 flex items-center justify-between bg-surface">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-full bg-primary-container/20 flex items-center justify-center font-bold text-primary text-sm">
+                    SP
+                  </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface leading-tight font-bold">Hey Siddharth 👋</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Bangalore, IN</span>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">notifications</span>
+</div>
+</div>
+<!-- Mobile Monthly Spend Telemetry Card -->
+<div class="mx-4 p-4 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-[12px] text-on-surface-variant">Total Spent This Month</span>
+<div class="px-2 py-0.5 rounded-full bg-secondary-fixed/50 text-on-secondary-fixed font-label-md text-[10px] font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">trending_up</span>
+<span>+12% saved</span>
+</div>
+</div>
+<div class="font-numeric-rupee-lg text-[26px] leading-tight text-on-surface font-extrabold tracking-tight">
+                  ₹32,450<span class="text-on-surface-variant font-normal text-sm">.00</span>
+</div>
+<!-- Budget Bar -->
+<div class="w-full bg-surface-container rounded-full h-2 mt-1 overflow-hidden">
+<div class="bg-primary-container h-full rounded-full w-[64%]"></div>
+</div>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant font-label-md">
+<span>₹32,450 spent</span>
+<span>Budget: ₹50,000 (64%)</span>
+</div>
+</div>
+<!-- Quick Action Chips -->
+<div class="grid grid-cols-4 gap-2 px-4 py-3">
+<div class="flex flex-col items-center gap-1">
+<div class="w-11 h-11 rounded-2xl bg-surface-container flex items-center justify-center text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-primary">qr_code_scanner</span>
+</div>
+<span class="font-label-md text-[10px] text-on-surface-variant font-bold">Track UPI</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-11 h-11 rounded-2xl bg-surface-container flex items-center justify-center text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-secondary">receipt_long</span>
+</div>
+<span class="font-label-md text-[10px] text-on-surface-variant font-bold">Scan Bill</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-11 h-11 rounded-2xl bg-surface-container flex items-center justify-center text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-tertiary">group</span>
+</div>
+<span class="font-label-md text-[10px] text-on-surface-variant font-bold">Split Rent</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-11 h-11 rounded-2xl bg-surface-container flex items-center justify-center text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-primary-container">auto_awesome</span>
+</div>
+<span class="font-label-md text-[10px] text-on-surface-variant font-bold">Ask AI</span>
+</div>
+</div>
+<!-- Recent Transactions Header -->
+<div class="px-4 pt-1 pb-1 flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold">Recent Spend</span>
+<span class="font-label-md text-[11px] text-primary cursor-pointer font-semibold">View All</span>
+</div>
+<!-- Transaction Item List -->
+<div class="px-4 pb-3 flex flex-col gap-2">
+<!-- Txn 1 -->
+<div class="p-2.5 rounded-xl bg-surface-container-lowest flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[16px]">restaurant</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-[12px] font-bold text-on-surface">Swiggy Gourmet</span>
+<span class="text-[10px] text-on-surface-variant font-body-sm">Today, 1:20 PM • UPI Autopay</span>
+</div>
+</div>
+<span class="font-label-lg text-[13px] font-bold text-primary">-₹380</span>
+</div>
+<!-- Txn 2 -->
+<div class="p-2.5 rounded-xl bg-surface-container-lowest flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[16px]">local_taxi</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-[12px] font-bold text-on-surface">Uber to Koramangala</span>
+<span class="text-[10px] text-on-surface-variant font-body-sm">Office Commute • Tagged</span>
+</div>
+</div>
+<span class="font-label-lg text-[13px] font-bold text-primary">-₹245</span>
+</div>
+<!-- Txn 3 (Income) -->
+<div class="p-2.5 rounded-xl bg-surface-container-lowest flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-[12px] font-bold text-on-surface">Monthly Salary Credited</span>
+<span class="text-[10px] text-secondary font-body-sm font-semibold">TCS Tech Solutions Ltd</span>
+</div>
+</div>
+<span class="font-label-lg text-[13px] font-bold text-secondary">+₹65,000</span>
+</div>
+</div>
+<!-- Bottom In-App Dock Navigation -->
+<div class="px-5 py-2.5 bg-surface-container-lowest flex items-center justify-between shadow-[0_-2px_10px_rgba(0,0,0,0.02)]">
+<div class="flex flex-col items-center gap-0.5 text-primary">
+<span class="material-symbols-outlined text-[18px]">home</span>
+<span class="text-[9px] font-bold font-label-md">Home</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">wallet</span>
+<span class="text-[9px] font-label-md">Expenses</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">pie_chart</span>
+<span class="text-[9px] font-label-md">Analytics</span>
+</div>
+<div class="flex flex-col items-center gap-0.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">smart_toy</span>
+<span class="text-[9px] font-label-md">AI Advisor</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative Floating Card on the Right (Overlapping) -->
+<div class="hidden sm:flex absolute -bottom-6 -left-8 bg-surface-container-lowest p-space-md rounded-2xl shadow-[0_12px_24px_-6px_rgba(15,23,42,0.08)] items-center gap-space-sm max-w-[210px] backdrop-blur-md">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[20px]">format_image_left</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-[11px] text-on-surface-variant font-semibold">Zero Bank Sharing</span>
+<span class="font-label-lg text-[13px] font-bold text-on-surface">Private &amp; Offline</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- 2. REGULATORY & TRUST CLARITY BANNER -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-[1200px] mx-auto px-gutter">
+<div class="p-space-lg md:p-space-xl rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="p-3 rounded-2xl bg-secondary-fixed/40 text-on-secondary-fixed shrink-0">
+<span class="material-symbols-outlined text-[28px]">lock_reset</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-headline-md text-headline-md text-on-surface font-bold">
+              Your finances, organized. Your decisions, clearer.
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+              FinTrack is an independent, non-custodial financial insights companion. We are <span class="text-on-surface font-semibold">not a bank, wallet, payment gateway, or money-transfer platform</span>. Your funds never enter our custody; they remain safely in your scheduled bank accounts while our local telemetry helps you stay on track.
+            </p>
+</div>
+</div>
+<div class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-surface-container font-label-md text-label-md text-on-surface whitespace-nowrap">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified</span>
+<span>Zero Account Access</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. APP PREVIEW GALLERY (MULTI-SCREEN SHOWCASE) -->
+<section class="max-w-[1200px] mx-auto px-gutter py-space-3xl w-full" id="features">
+<div class="flex flex-col items-center text-center mb-space-2xl">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider mb-space-2xs">Mobile Architecture</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface font-extrabold tracking-tight">
+        Engineered for the speed of modern mobile life
+      </h2>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-2xl mt-space-xs">
+        Four responsive views meticulously crafted for digital natives living on UPI, salary days, and weekend group splits.
+      </p>
+</div>
+<!-- 4 Interactive Mobile Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Screen 1: Home Dashboard -->
+<div class="flex flex-col rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-shadow">
+<div class="w-full bg-surface-container-low rounded-2xl p-space-md flex flex-col gap-3 min-h-[360px]">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-[11px] text-on-surface-variant font-bold uppercase">Cashflow Today</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1">
+<span class="font-body-sm text-[11px] text-on-surface-variant">Daily Burn Rate Limit</span>
+<span class="font-numeric-rupee-md text-numeric-rupee-md text-on-surface font-bold">₹1,450 / day</span>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-1 overflow-hidden">
+<div class="bg-primary-container h-full w-[45%]"></div>
+</div>
+</div>
+<!-- Mini breakdown -->
+<div class="flex flex-col gap-2 pt-1">
+<div class="flex items-center justify-between text-body-sm text-[12px]">
+<span class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span>Swiggy &amp; Dining</span>
+</span>
+<span class="font-bold">₹640</span>
+</div>
+<div class="flex items-center justify-between text-body-sm text-[12px]">
+<span class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span>Metro Commute</span>
+</span>
+<span class="font-bold">₹90</span>
+</div>
+<div class="flex items-center justify-between text-body-sm text-[12px]">
+<span class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Quick Commerce</span>
+</span>
+<span class="font-bold">₹420</span>
+</div>
+</div>
+<div class="mt-auto pt-2 flex items-center justify-center">
+<div class="px-3 py-1 rounded-full bg-surface text-[11px] font-label-md font-bold text-on-surface shadow-sm">
+              Live Real-Time Sync
+            </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-1">
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Home Dashboard</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Real-time daily burn rate, categorized spend pace, and instantaneous UPI micro-logging.</p>
+</div>
+</div>
+<!-- Screen 2: Smart Expenses & Split -->
+<div class="flex flex-col rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-shadow">
+<div class="w-full bg-surface-container-low rounded-2xl p-space-md flex flex-col gap-3 min-h-[360px]">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-[11px] text-on-surface-variant font-bold uppercase">Shared Split</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed text-[10px] font-bold">2 Pending</span>
+</div>
+<!-- Flat 402 Rent Card -->
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-[13px] font-bold text-on-surface">Flat 402 Rent &amp; WiFi</span>
+<span class="font-label-md text-[12px] text-secondary font-bold">₹18,000</span>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant">Split with Rohan, Tanya &amp; Siddharth</p>
+<div class="flex items-center justify-between pt-1">
+<div class="flex -space-x-2 overflow-hidden">
+<div class="inline-block h-6 w-6 rounded-full bg-primary-container text-white text-[10px] font-bold flex items-center justify-center">R</div>
+<div class="inline-block h-6 w-6 rounded-full bg-tertiary text-white text-[10px] font-bold flex items-center justify-center">T</div>
+<div class="inline-block h-6 w-6 rounded-full bg-secondary text-white text-[10px] font-bold flex items-center justify-center">S</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold">1-Tap Paid</span>
+</div>
+</div>
+<!-- Goa Trip Card -->
+<div class="p-3 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1">
+<span class="font-label-md text-[12px] font-bold text-on-surface">Goa AirBnB Booking</span>
+<div class="flex items-center justify-between text-[11px]">
+<span class="text-on-surface-variant font-body-sm">Your share: ₹3,400</span>
+<span class="text-primary font-bold">Unsettled</span>
+</div>
+</div>
+<div class="mt-auto pt-2 flex items-center justify-center">
+<div class="px-3 py-1 rounded-full bg-surface text-[11px] font-label-md font-bold text-on-surface shadow-sm">
+              Automated Reminders
+            </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-1">
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Smart Expenses &amp; Split</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Zero awkward flatmate chase-ups. Group rent, grocery, and road trip calculations on autopilot.</p>
+</div>
+</div>
+<!-- Screen 3: Analytics & Burn Rate -->
+<div class="flex flex-col rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-shadow">
+<div class="w-full bg-surface-container-low rounded-2xl p-space-md flex flex-col gap-3 min-h-[360px]">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-[11px] text-on-surface-variant font-bold uppercase">Analytics Breakdown</span>
+<span class="font-label-md text-[11px] text-on-surface font-bold">This Month</span>
+</div>
+<!-- SVG Spend Chart -->
+<div class="flex items-center justify-center py-2">
+<svg class="w-28 h-28 transform -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="4.5"></path>
+<path class="text-primary-container" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="40, 100" stroke-width="4.5"></path>
+<path class="text-tertiary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="34, 100" stroke-dashoffset="-40" stroke-width="4.5"></path>
+<path class="text-secondary" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="14, 100" stroke-dashoffset="-74" stroke-width="4.5"></path>
+</svg>
+</div>
+<div class="grid grid-cols-2 gap-2 text-[11px]">
+<div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-primary-container"></span><span>Rent 40%</span></div>
+<div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-tertiary"></span><span>Food 34%</span></div>
+<div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-secondary"></span><span>Travel 14%</span></div>
+<div class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded bg-surface-container-highest"></span><span>Savings 12%</span></div>
+</div>
+<div class="mt-auto pt-2 flex items-center justify-center">
+<div class="px-3 py-1 rounded-full bg-surface text-[11px] font-label-md font-bold text-on-surface shadow-sm">
+              Predictive Trends
+            </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-1">
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Analytics &amp; Burn Rate</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Visual distribution of where your stipend or paycheck disperses with MoM comparisons.</p>
+</div>
+</div>
+<!-- Screen 4: FinTrack AI Advisor -->
+<div class="flex flex-col rounded-3xl bg-surface-container-lowest p-space-md shadow-sm hover:shadow-md transition-shadow">
+<div class="w-full bg-surface-container-low rounded-2xl p-space-md flex flex-col gap-3 min-h-[360px]">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-[11px] text-on-surface-variant font-bold uppercase">AI Copilot</span>
+<span class="material-symbols-outlined text-[16px] text-primary-container">arrow_back_ios_new</span>
+</div>
+<!-- Chat prompt -->
+<div class="p-2.5 rounded-2xl rounded-tr-none bg-surface-container-highest text-on-surface self-end max-w-[85%] text-[11px] font-body-sm">
+            Can I afford the Goa trip next weekend?
+          </div>
+<!-- AI Answer -->
+<div class="p-3 rounded-2xl rounded-tl-none bg-surface-container-lowest shadow-sm text-on-surface flex flex-col gap-1 max-w-[90%] text-[11px]">
+<div class="flex items-center gap-1 text-primary-container font-bold">
+<span class="material-symbols-outlined text-[13px]">bolt</span>
+<span>FinTrack AI</span>
+</div>
+<p class="font-body-sm leading-relaxed">
+              Yes! You have a <span class="font-bold text-secondary">₹8,200 safety buffer</span> after factoring in your ₹15,000 monthly SIP and flat rent deduction.
+            </p>
+</div>
+<div class="mt-auto pt-2 flex items-center justify-center">
+<div class="px-3 py-1 rounded-full bg-surface text-[11px] font-label-md font-bold text-on-surface shadow-sm">
+              Context-Aware Reasoning
+            </div>
+</div>
+</div>
+<div class="pt-space-md flex flex-col gap-1">
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">FinTrack AI Advisor</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conversational spending sanity checks that keep your lifestyle aspirations completely guilt-free.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. CORE FEATURES (8 POLISHED BENTO CARDS) -->
+<section class="w-full bg-surface-container-low py-space-3xl">
+<div class="max-w-[1200px] mx-auto px-gutter">
+<div class="flex flex-col items-center text-center mb-space-2xl">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider mb-space-2xs">Complete Capabilities</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface font-extrabold tracking-tight">
+          Everything young professionals need in one APK
+        </h2>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-2xl mt-space-xs">
+          Built specifically for Indian financial realities: UPI autopay, corporate claim exports, and rent splits.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Feature 1 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-xl bg-primary-container/10 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[26px]">sms</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Instant UPI Parsing</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Real-time parsing of incoming bank notifications with zero human delay. Every chai, metro swipe, and dinner is logged instantly.
+          </p>
+</div>
+<!-- Feature 2 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[26px]">label</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Smart Auto-Tagging</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Machine learning matches merchants like Blinkit, Zepto, Zomato, or Uber directly into organized category buckets.
+          </p>
+</div>
+<!-- Feature 3 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[26px]">document_scanner</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Receipt OCR &amp; Bills</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Snap paper dinner receipts or attach Swiggy invoices. Our on-device OCR extracts line-item totals effortlessly.
+          </p>
+</div>
+<!-- Feature 4 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-[26px]">receipt</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Corporate Reimbursements</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Tag business expenses with one click. Generate clean, pre-formatted PDF claim summaries ready for HR and Finance.
+          </p>
+</div>
+<!-- Feature 5 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[26px]">call_split</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Flatmate Splits</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            No messy spreadsheets. Divide rent, Wi-Fi, and Cook salaries with automated calculation breakdowns and UPI pay links.
+          </p>
+</div>
+<!-- Feature 6 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[26px]">tune</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Dynamic Budget Ceilings</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Set flexible spend limits on weekend parties or food delivery. Receive smart push warnings before you hit the limit.
+          </p>
+</div>
+<!-- Feature 7 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-xl bg-primary-container/20 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[26px]">psychology</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Proactive AI Nudges</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Receive helpful weekly summaries: "You spent 22% more on weekend dining compared to last month—here is your adjust plan."
+          </p>
+</div>
+<!-- Feature 8 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-all">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed-dim/40 flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[26px]">lock</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Zero Data Monetization</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            No credit card affiliate ads, zero telemetry brokerage, and zero spam calls. FinTrack is your private financial fortress.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. HOW IT WORKS (3 SIMPLE STEPS) -->
+<section class="max-w-[1200px] mx-auto px-gutter py-space-3xl w-full">
+<div class="flex flex-col items-center text-center mb-space-2xl">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider mb-space-2xs">Seamless Setup</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface font-extrabold tracking-tight">
+        Up and running in less than 90 seconds
+      </h2>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-xl mt-space-xs">
+        No bank logins or credential transfers required. Start taking control with zero friction.
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-xl relative">
+<!-- Step 1 -->
+<div class="flex flex-col items-start gap-space-sm p-space-lg rounded-3xl bg-surface-container-lowest shadow-sm relative z-10">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary font-headline-md text-headline-md flex items-center justify-center font-bold">
+          1
+        </div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">
+          Connect Authorized Alerts
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Grant granular on-device read permissions for transaction notifications or enter quick cash spends manually in seconds.
+        </p>
+<div class="mt-2 w-full p-3 rounded-xl bg-surface-container-low flex items-center gap-2 text-[12px] font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span>Permission revoked anytime</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-start gap-space-sm p-space-lg rounded-3xl bg-surface-container-lowest shadow-sm relative z-10">
+<div class="w-12 h-12 rounded-full bg-on-surface text-surface font-headline-md text-headline-md flex items-center justify-center font-bold">
+          2
+        </div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">
+          Auto-Organize Expenses
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          The embedded engine tags each item by merchant type, identifies roomie splits, and marks eligible corporate claims.
+        </p>
+<div class="mt-2 w-full p-3 rounded-xl bg-surface-container-low flex items-center gap-2 text-[12px] font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span>Zero manual data entry</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-start gap-space-sm p-space-lg rounded-3xl bg-surface-container-lowest shadow-sm relative z-10">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary font-headline-md text-headline-md flex items-center justify-center font-bold">
+          3
+        </div>
+<h3 class="font-headline-md text-headline-md text-on-surface font-bold">
+          Act on Instant Intelligence
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Receive clear weekly pacing updates, track your SIP growth buffers, and make weekend plans without financial anxiety.
+        </p>
+<div class="mt-2 w-full p-3 rounded-xl bg-surface-container-low flex items-center gap-2 text-[12px] font-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span>
+<span>Peace of mind guaranteed</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. HIGH-CONVERSION DOWNLOAD SECTION -->
+<section class="w-full max-w-[1200px] mx-auto px-gutter py-space-xl" id="download">
+<div class="rounded-[32px] bg-gradient-to-br from-inverse-surface to-on-surface text-inverse-on-surface p-space-xl md:p-space-2xl shadow-xl relative overflow-hidden">
+<!-- Ambient Glow Decorator inside Container -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary-container/20 rounded-full blur-3xl pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
+<!-- Action Details -->
+<div class="lg:col-span-8 flex flex-col items-start gap-space-md">
+<div class="inline-flex items-center gap-2 px-space-md py-1 rounded-full bg-surface-container-lowest/10 backdrop-blur-md">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">security</span>
+<span class="font-label-md text-label-md text-surface-container-low">SHA-256 Verified • Malware-Scanned</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl md:text-[44px] leading-tight font-extrabold text-surface-container-lowest tracking-tight">
+            Take total control of your spending today.
+          </h2>
+<p class="font-body-xl text-body-xl text-surface-dim max-w-xl">
+            Download the official FinTrack Android APK directly. Free forever, no intrusive ads, and zero credit card spam.
+          </p>
+<!-- Download Action Details -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md w-full pt-space-xs">
+<button class="group inline-flex items-center justify-center gap-space-md px-space-xl py-space-md rounded-full bg-primary-container text-on-primary font-label-lg text-[16px] shadow-[0_12px_30px_rgba(255,90,54,0.4)] hover:brightness-110 transition-all cursor-pointer" id="downloadBtn" onclick="simulateDownload()">
+<span class="material-symbols-outlined text-[26px]">android</span>
+<div class="flex flex-col items-start text-left">
+<span class="font-headline-md text-[17px] font-bold leading-tight" id="downloadBtnText">Download APK (v2.4.1)</span>
+<span class="font-label-md text-[11px] opacity-90">28 MB • Direct Android Package</span>
+</div>
+<span class="material-symbols-outlined text-[22px] transition-transform group-hover:translate-y-0.5">file_download</span>
+</button>
+</div>
+<!-- Proof Metrics -->
+<div class="flex flex-wrap items-center gap-space-lg pt-space-xs text-body-sm text-surface-dim">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">download_done</span>
+              Over 50,000+ APK downloads
+            </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">android</span>
+              Android 9.0+ compatible
+            </span>
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">verified</span>
+              Google Play Protect Safe
+            </span>
+</div>
+</div>
+<!-- Interactive Scan QR Code Preview -->
+<div class="lg:col-span-4 flex flex-col items-center justify-center">
+<div class="p-space-lg rounded-3xl bg-surface-container-lowest text-on-surface shadow-md flex flex-col items-center gap-space-sm text-center">
+<div class="w-44 h-44 bg-surface-container rounded-2xl flex items-center justify-center p-3">
+<!-- Inline QR Code SVG Mockup -->
+<svg class="w-full h-full text-on-surface" fill="currentColor" viewbox="0 0 100 100">
+<!-- Outer anchors -->
+<path d="M0 0h30v30H0zm5 5v20h20V5zm5 5h10v10H10zM70 0h30v30H70zm5 5v20h20V5zm5 5h10v10H80zM0 70h30v30H0zm5 5v20h20V75zm5 5h10v10H10z"></path>
+<!-- Randomized data pixel grid -->
+<rect height="8" width="8" x="38" y="5"></rect>
+<rect height="8" width="8" x="52" y="10"></rect>
+<rect height="8" width="8" x="38" y="22"></rect>
+<rect height="8" width="8" x="15" y="42"></rect>
+<rect height="8" width="8" x="28" y="42"></rect>
+<rect height="8" width="16" x="42" y="42"></rect>
+<rect height="8" width="8" x="68" y="42"></rect>
+<rect height="8" width="8" x="85" y="42"></rect>
+<rect height="15" width="8" x="42" y="55"></rect>
+<rect height="8" width="15" x="55" y="55"></rect>
+<rect height="8" width="8" x="75" y="55"></rect>
+<rect height="15" width="8" x="38" y="75"></rect>
+<rect height="8" width="18" x="52" y="75"></rect>
+<rect height="15" width="15" x="75" y="75"></rect>
+</svg>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold">Scan to Download</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant">Point your Android phone camera to install</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. SECURITY & PRIVACY HIGHLIGHTS -->
+<section class="max-w-[1200px] mx-auto px-gutter py-space-3xl w-full">
+<div class="flex flex-col items-center text-center mb-space-2xl">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider mb-space-2xs">Security Core</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface font-extrabold tracking-tight">
+        Private by design. Secure by default.
+      </h2>
+<p class="font-body-xl text-body-xl text-on-surface-variant max-w-xl mt-space-xs">
+        We believe personal finance data is strictly personal. No brokers, no telecallers.
+      </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[22px]">enhanced_encryption</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">AES-256 On-Device</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Your transaction logs are stored within your smartphone’s secure enclave with military-grade encryption.
+        </p>
+</div>
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined text-[22px]">toggle_on</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Granular Consent</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          You dictate what FinTrack reads. Disable automatic parsing or enable manual-only logging at any instant.
+        </p>
+</div>
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[22px]">visibility_off</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Masked Telemetry</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          FinTrack never reads or holds full account numbers, debit pins, OTPs, or net banking access credentials.
+        </p>
+</div>
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+<div class="w-10 h-10 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-[22px]">block</span>
+</div>
+<h3 class="font-headline-md text-[18px] font-bold text-on-surface">Zero Data Brokering</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          We will never sell your profile to loans, credit cards, or insurance marketing agencies. Ever.
+        </p>
+</div>
+</div>
+</section>
+<!-- 8. FAQ ACCORDIONS -->
+<section class="max-w-[900px] mx-auto px-gutter pb-space-3xl w-full">
+<div class="flex flex-col items-center text-center mb-space-2xl">
+<span class="font-label-lg text-label-lg text-primary uppercase tracking-wider mb-space-2xs">Got Questions?</span>
+<h2 class="font-headline-xl text-headline-xl text-on-surface font-extrabold tracking-tight">
+        Frequently Asked Questions
+      </h2>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- FAQ 1 -->
+<div class="p-space-md md:p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-2 cursor-pointer" onclick="toggleFaq(this)">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-[17px] font-bold text-on-surface">
+            How do I install the direct FinTrack Android APK?
+          </h3>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform transform">expand_more</span>
+</div>
+<p class="faq-content hidden font-body-md text-body-md text-on-surface-variant pt-2 leading-relaxed">
+          Tap the "Download FinTrack APK" button above. Once downloaded, tap the notification or locate the file in your "Downloads" folder. If prompted, allow your browser to "Install unknown apps". FinTrack is cryptographically signed and 100% verified via Google Play Protect.
+        </p>
+</div>
+<!-- FAQ 2 -->
+<div class="p-space-md md:p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-2 cursor-pointer" onclick="toggleFaq(this)">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-[17px] font-bold text-on-surface">
+            Does FinTrack have access to my bank account or money?
+          </h3>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform transform">expand_more</span>
+</div>
+<p class="faq-content hidden font-body-md text-body-md text-on-surface-variant pt-2 leading-relaxed">
+          No. FinTrack is an independent information and spend-insights companion app. It is not a bank, payment processor, or wallet. It cannot execute transactions, initiate withdrawals, or debit money from your accounts.
+        </p>
+</div>
+<!-- FAQ 3 -->
+<div class="p-space-md md:p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-2 cursor-pointer" onclick="toggleFaq(this)">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-[17px] font-bold text-on-surface">
+            Is FinTrack really free to use?
+          </h3>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform transform">expand_more</span>
+</div>
+<p class="faq-content hidden font-body-md text-body-md text-on-surface-variant pt-2 leading-relaxed">
+          Yes! All core expense tracking, receipt scanning, shared splits, and monthly spend analytics are completely free with zero subscription requirements for Indian early-career users.
+        </p>
+</div>
+<!-- FAQ 4 -->
+<div class="p-space-md md:p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-2 cursor-pointer" onclick="toggleFaq(this)">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-[17px] font-bold text-on-surface">
+            Will I get spam calls or credit card sales pitches?
+          </h3>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant transition-transform transform">expand_more</span>
+</div>
+<p class="faq-content hidden font-body-md text-body-md text-on-surface-variant pt-2 leading-relaxed">
+          Never. Most legacy apps make money by reselling user numbers to loan agents. FinTrack has a strict zero-third-party sharing policy and operates an ad-free clean interface.
+        </p>
+</div>
+</div>
+</section>
+<!-- Interactive Scripts -->
+<script>
+    function toggleFaq(card) {
+      const content = card.querySelector('.faq-content');
+      const icon = card.querySelector('.material-symbols-outlined');
+      if (content.classList.contains('hidden')) {
+        content.classList.remove('hidden');
+        icon.classList.add('rotate-180');
+      } else {
+        content.classList.add('hidden');
+        icon.classList.remove('rotate-180');
+      }
+    }
+
+    function simulateDownload() {
+      const btn = document.getElementById('downloadBtn');
+      const text = document.getElementById('downloadBtnText');
+      text.innerText = 'Starting Download...';
+      btn.classList.add('opacity-80');
+      
+      setTimeout(() => {
+        text.innerText = 'Downloading FinTrack-v2.4.1.apk';
+        setTimeout(() => {
+          text.innerText = 'Downloaded! Check Notifications';
+          btn.classList.remove('opacity-80');
+          setTimeout(() => {
+            text.innerText = 'Download APK (v2.4.1)';
+          }, 3000);
+        }, 1200);
+      }, 800);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-3xl"><div class="max-w-[1200px] mx-auto px-gutter pt-space-2xl pb-space-xl"><div class="flex flex-col md:flex-row md:items-start justify-between gap-space-xl mb-space-2xl"><div class="max-w-sm"><div class="flex items-center gap-space-sm mb-space-sm"><img alt="FinTrack Logo Mark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1W_xf5q-w5h4aptoamO1P-HJpOvw3P6PWTUBLae3DXZwFI0xA5wIwWtfQSMWgGTqQ-VK7gNiIqjjvAFSSyL3-r0xzQp_6PJZqKrvyVPRGemZ41EnRhMgdrmVmyuhbc7IQr1Ff6N2pwy1Bxi6g_kqFH71QtH2VUcg8UunrNx11ELZpulQcK1Se7KtCdq7v4qZaaVjBDIYTZcOV8Pjicwp43zuSPFVAgdbHAVFEbyOIxVLtWbbAuOAk1m5Q"/><span class="font-headline-md text-headline-md text-on-surface font-bold">FinTrack</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Demystifying personal wealth creation for India's young professionals. Manage early paychecks, micro-investments, and UPI spend telemetry effortlessly.</p></div><div class="flex flex-wrap gap-space-2xl"><div class="flex flex-col gap-space-xs"><span class="font-label-lg text-label-lg text-on-surface font-bold mb-space-2xs">Product</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="home" href="#">Features</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-it-works" href="#">How It Works</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="security" href="#">Security</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="faq" href="#">FAQ</a></div><div class="flex flex-col gap-space-xs"><span class="font-label-lg text-label-lg text-on-surface font-bold mb-space-2xs">Company &amp; Legal</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="terms-of-service" href="#">Terms of Service</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></div></div></div><div class="p-space-md rounded-xl bg-surface-container-high mb-space-xl"><p class="font-body-sm text-body-sm text-on-surface-variant">FinTrack provides financial insights based on your data. It does not provide regulated investment or tax advice. FinTrack is an information and financial-insights app, not a banking, wallet, payment or money-transfer service.</p></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-sm pt-space-md"><span class="font-body-sm text-body-sm text-on-surface-variant">© 2025 FinTrack Technologies India Pvt. Ltd. All rights reserved.</span><div class="flex items-center gap-space-md"><span class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span> 256-bit Encrypted</span></div></div></div></footer></body></html>
